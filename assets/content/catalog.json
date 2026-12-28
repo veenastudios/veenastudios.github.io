@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "aakash",
+      "title": "आकाश की ज़मीनी उड़ान",
+      "cover": "/VS-001-Aakash-Ki-Zameeni-Udaan.png",
+      "type": "book",
+      "author": "Varun Gupta",
+      "language": "Hindi",
+      "genre": "आत्मकथा",
+      "description": "संघर्ष से अकेलेपन तक की कहानी।",
+      "label": "VS-001",
+      "detailUrl": "/books/aakash-ki-zameeni-udaan.html",
+      "readUrl": "/books/read-aakash.html",
+      "downloadUrl": "/books/aakash-reading-sample.pdf",
+      "availability": "preview",
+      "views": {
+        "books": 30,
+        "ebooks": 10
+      }
+    },
+    {
+      "id": "dur-kisne-kiya",
+      "title": "दूर किसने किया, पास कौन आया?",
+      "cover": "/file_00000000f9a48208b324f6f205e9ae7c.png",
+      "type": "story",
+      "author": "Varun Gupta",
+      "language": "Hindi",
+      "genre": "प्रेम की परीक्षा",
+      "description": "तीन मित्रों के बीच प्रेम, विश्वास और विश्वासघात का रहस्य।",
+      "label": "VEENA ORIGINALS",
+      "detailUrl": "/stories/dur-kisne-kiya/",
+      "readUrl": "/stories/dur-kisne-kiya/",
+      "availability": "series",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "छह महीने बाद",
+          "url": "/stories/dur-kisne-kiya/bhag-1.html",
+          "cover": "/stories/dur-kisne-kiya/p2.webp"
+        },
+        {
+          "number": 2,
+          "title": "फीकी चाय",
+          "url": "/stories/dur-kisne-kiya/bhag-2.html",
+          "cover": "/stories/dur-kisne-kiya/p9.webp"
+        },
+        {
+          "number": 3,
+          "title": "छह महीने पुराना संदेश",
+          "url": "/stories/dur-kisne-kiya/bhag-3.html",
+          "cover": "/stories/dur-kisne-kiya/p15.webp"
+        }
+      ],
+      "views": {
+        "ebooks": 20,
+        "stories": 10
+      }
+    },
+    {
+      "id": "matlabi-rishte",
+      "title": "मतलबी रिश्ते और अपने",
+      "cover": "/a_cinematic_highly_detailed_hindi_book_poster_cov.png",
+      "type": "story",
+      "author": "Varun Gupta",
+      "language": "Hindi",
+      "genre": "कहानी",
+      "description": "वक्त बदलता है… और वक्त के साथ लोग भी। दिखावे, बदलते रिश्तों और अपनों की पहचान की कहानी।",
+      "label": "VEENA PUBLISHING",
+      "detailUrl": "/Matlabi_Rishte_Aur_Apne_Ebook.pdf",
+      "readUrl": "/Matlabi_Rishte_Aur_Apne_Ebook.pdf",
+      "downloadUrl": "/Matlabi_Rishte_Aur_Apne_Ebook.pdf",
+      "availability": "complete",
+      "views": {
+        "ebooks": 30,
+        "stories": 20
+      }
+    },
+    {
+      "id": "ek-pita",
+      "title": "एक पिता — मजबूर या मजबूत?",
+      "cover": "/file_000000007bbc8208aeaf68e0f0e97b8e.png",
+      "type": "book",
+      "author": "Varun Gupta",
+      "language": "Hindi",
+      "genre": "लघु उपन्यास",
+      "description": "पिता के त्याग और परिवार के रिश्तों पर आधारित लघु उपन्यास।",
+      "label": "VEENA PUBLISHING · 12 CHAPTERS · FREE",
+      "detailUrl": "/Ek_Pita_Duplicate_Removed.pdf",
+      "readUrl": "/Ek_Pita_Duplicate_Removed.pdf",
+      "downloadUrl": "/Ek_Pita_Duplicate_Removed.pdf",
+      "availability": "complete",
+      "chapterCount": 12,
+      "views": {
+        "books": 10,
+        "ebooks": 40
+      }
+    },
+    {
+      "id": "roll-number-27-story",
+      "workId": "roll-number-27",
+      "title": "Roll Number 27",
+      "cover": "/stories/haziri-27/cover.jpg?v=roll-number-27",
+      "type": "story",
+      "author": "Varun Gupta",
+      "language": "Hindi, English & Hinglish",
+      "genre": "Horror · Suspense",
+      "description": "पाँच दोस्त, कॉलेज की एक सुनसान इमारत और कमरा नंबर 27 का बंद दरवाज़ा।",
+      "label": "VEENA ORIGINALS",
+      "detailUrl": "/stories/haziri-27/",
+      "readUrl": "/stories/haziri-27/",
+      "availability": "editions",
+      "views": {
+        "ebooks": 50,
+        "stories": 30
+      }
+    },
+    {
+      "id": "prisoner-of-time",
+      "title": "Prisoner of Time or Destiny?",
+      "secondaryTitle": "समय का बंदी या नियति का?",
+      "cover": "/a_cinematic_high_detail_sci_fi_thriller_poster_wi.png",
+      "type": "novel",
+      "author": "Varun Gupta",
+      "language": "Hindi",
+      "genre": "Science Fiction · Mystery · Romance · Thriller",
+      "description": "Science fiction, mystery and destiny. Explore the series.",
+      "label": "VEENA STUDIOS ORIGINAL · 3 PARTS",
+      "detailUrl": "/books/prisoner-of-time-or-destiny.html",
+      "readUrl": "/books/prisoner-of-time-or-destiny.html",
+      "availability": "series",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "अनजान चेहरे, जुड़ी नियति",
+          "url": "/Prisoner_of_Time_Chapter_1.pdf"
+        },
+        {
+          "number": 2,
+          "title": "शक्तियों की कीमत",
+          "url": "/Prisoner_of_Time_Chapter_2.pdf"
+        },
+        {
+          "number": 3,
+          "title": "शक्ति या रहस्य?",
+          "url": "/Prisoner_of_Time_Chapter_3.pdf"
+        },
+        {
+          "number": 4,
+          "title": "एक नए चेहरे का आगमन",
+          "url": "/Prisoner_of_Time_Chapter_4.pdf"
+        },
+        {
+          "number": 5,
+          "title": "मित्रता के पीछे छिपा उद्देश्य",
+          "url": "/Prisoner_of_Time_Chapter_5.pdf"
+        },
+        {
+          "number": 6,
+          "title": "शक्ति का अहंकार",
+          "url": "/Prisoner_of_Time_Chapter_6.pdf"
+        },
+        {
+          "number": 7,
+          "title": "एक अनचाहा सत्य",
+          "url": "/Prisoner_of_Time_Chapter_7.pdf"
+        },
+        {
+          "number": 8,
+          "title": "मित्रता की पहली दरार",
+          "url": "/Prisoner_of_Time_Chapter_8.pdf"
+        },
+        {
+          "number": 9,
+          "title": "सहनशीलता की सीमा",
+          "url": "/Prisoner_of_Time_Chapter_9.pdf"
+        },
+        {
+          "number": 10,
+          "title": "पहला संदेह, पहला भय",
+          "url": "/Prisoner_of_Time_Chapter_10_Final.pdf"
+        },
+        {
+          "number": 11,
+          "title": "शक्ति कहाँ गई?",
+          "url": "/assets/books/prisoner-of-time/chapters/Prisoner_of_Time_Chapter_11.pdf"
+        },
+        {
+          "number": 12,
+          "title": "तस्वीर में वही आदमी",
+          "url": "/assets/books/prisoner-of-time/chapters/Prisoner_of_Time_Chapter_12.pdf"
+        },
+        {
+          "number": 13,
+          "title": "वही कॉलेज, वही चेहरे",
+          "url": "/assets/books/prisoner-of-time/chapters/Prisoner_of_Time_Chapter_13.pdf"
+        },
+        {
+          "number": 14,
+          "title": "अनदेखी निगाहें",
+          "url": "/assets/books/prisoner-of-time/chapters/Prisoner_of_Time_Chapter_14.pdf"
+        },
+        {
+          "number": 15,
+          "title": "शक्तियों का टकराव",
+          "url": "/assets/books/prisoner-of-time/chapters/Prisoner_of_Time_Chapter_15_Final.pdf"
+        }
+      ],
+      "views": {
+        "books": 20,
+        "ebooks": 55
+      }
+    },
+    {
+      "id": "grounded-wings",
+      "title": "The Grounded Wings",
+      "cover": "/VS-002-The-Grounded-Wings.png",
+      "type": "book",
+      "author": "Varun Gupta",
+      "language": "English",
+      "genre": "Autobiography",
+      "description": "A story of struggle, resilience and the journey that changes everything.",
+      "label": "VS-002",
+      "detailUrl": "/books/the-grounded-wings.html",
+      "readUrl": "/books/the-grounded-wings.html#preview",
+      "availability": "preview",
+      "views": {
+        "books": 40,
+        "ebooks": 60
+      }
+    },
+    {
+      "id": "love",
+      "title": "Love",
+      "bookTitle": "LOVE",
+      "cover": "/LOVE-The-Complete-Guide.png",
+      "type": "book",
+      "author": "Varun Gupta",
+      "language": "Hindi & English",
+      "genre": "Relationships",
+      "description": "Relationships, emotions and the questions we often leave unspoken.",
+      "label": "VEENA PUBLISHING",
+      "detailUrl": "/books/love.html",
+      "availability": "planned",
+      "views": {
+        "books": 50,
+        "ebooks": 70
+      }
+    },
+    {
+      "id": "roll-number-27-comic",
+      "workId": "roll-number-27",
+      "title": "Roll Number 27",
+      "cover": "/comics/page-1.webp",
+      "type": "comic",
+      "author": "Varun Gupta",
+      "language": "Hinglish",
+      "genre": "Horror · Mystery",
+      "description": "Five friends enter an abandoned college building. A locked classroom and a mysterious attendance register turn their final visit into a night of terror.",
+      "label": "VEENA ORIGINALS",
+      "detailUrl": "/comics/roll-number-27/",
+      "readUrl": "/comics/roll-number-27/",
+      "downloadUrl": "/comics/roll-number-27/Roll_Number_27_Comic.pdf",
+      "availability": "complete",
+      "pageCount": 22,
+      "views": {
+        "comics": 10
+      }
+    }
+  ]
+}
