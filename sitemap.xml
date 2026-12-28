@@ -1,10 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://veenastudios.in/</loc><lastmod>2026-10-15</lastmod></url>
-<url><loc>https://veenastudios.in/books/aakash-ki-zameeni-udaan.html</loc><lastmod>2026-10-15</lastmod></url>
-<url><loc>https://veenastudios.in/books/the-grounded-wings.html</loc><lastmod>2026-10-15</lastmod></url>
-<url><loc>https://veenastudios.in/books/love.html</loc><lastmod>2026-10-15</lastmod></url>
-<url><loc>https://veenastudios.in/books/read-aakash.html</loc><lastmod>2026-10-15</lastmod></url>
-<url><loc>https://veenastudios.in/traffic-escape.html</loc><lastmod>2026-10-15</lastmod></url>
-<url><loc>https://veenastudios.in/privacy.html</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://veenastudios.in/</loc></url>
+  <url><loc>https://veenastudios.in/catalogue.html</loc></url>
+  <url><loc>https://veenastudios.in/ebooks.html</loc></url>
+  <url><loc>https://veenastudios.in/comics/</loc></url>
+  <url><loc>https://veenastudios.in/stories/</loc></url>
+  <url><loc>https://veenastudios.in/stories/short-stories/</loc></url>
+  <url><loc>https://veenastudios.in/videos.html</loc></url>
+  <url><loc>https://veenastudios.in/games.html</loc></url>
+  <url><loc>https://veenastudios.in/sr-kids.html</loc></url>
+  <url><loc>https://veenastudios.in/audiobooks.html</loc></url>
+  <url><loc>https://veenastudios.in/about.html</loc></url>
+  <url><loc>https://veenastudios.in/books/prisoner-of-time-or-destiny.html</loc></url>
+  <url><loc>https://veenastudios.in/books/aakash-ki-zameeni-udaan.html</loc></url>
+  <url><loc>https://veenastudios.in/books/the-grounded-wings.html</loc></url>
+  <url><loc>https://veenastudios.in/books/love.html</loc></url>
+  <url><loc>https://veenastudios.in/books/read-aakash.html</loc></url>
+  <url><loc>https://veenastudios.in/stories/haziri-27/</loc></url>
+  <url><loc>https://veenastudios.in/stories/dur-kisne-kiya/</loc></url>
+  <url><loc>https://veenastudios.in/comics/roll-number-27/</loc></url>
+  <url><loc>https://veenastudios.in/privacy.html</loc></url>
+  <url><loc>https://veenastudios.in/books/sr-kids-jungle-activity.html</loc></url>
+  <url><loc>https://veenastudios.in/books/sr-kids-maths-adventure.html</loc></url>
+  <url><loc>https://veenastudios.in/stories/dur-kisne-kiya/bhag-1.html</loc></url>
+  <url><loc>https://veenastudios.in/stories/dur-kisne-kiya/bhag-2.html</loc></url>
+  <url><loc>https://veenastudios.in/stories/dur-kisne-kiya/bhag-3.html</loc></url>
+  <url><loc>https://veenastudios.in/tap-rush/</loc></url>
+  <url><loc>https://veenastudios.in/traffic-escape.html</loc></url>
 </urlset>

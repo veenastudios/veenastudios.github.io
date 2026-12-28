@@ -267,6 +267,43 @@
       "views": {
         "comics": 10
       }
+    },
+    {
+      "id": "sr-kids-jungle",
+      "title": "Jungle Activity Adventure",
+      "cover": "/assets/kids/jungle-cover.webp",
+      "type": "book",
+      "author": "Varun Gupta",
+      "language": "English",
+      "genre": "Activity & Learning",
+      "description": "Jungle-themed puzzles, counting and playful learning for ages 4–9.",
+      "label": "SR KIDS · VS-003",
+      "detailUrl": "/books/sr-kids-jungle-activity.html",
+      "readUrl": "/books/sr-kids-jungle-activity.html#preview",
+      "downloadUrl": "/assets/kids/jungle-sample.pdf",
+      "availability": "preview",
+      "views": {
+        "books": 60,
+        "ebooks": 80,
+        "kids": 10
+      }
+    },
+    {
+      "id": "sr-kids-maths",
+      "title": "My First Maths Adventure",
+      "cover": "/assets/kids/maths-cover.webp",
+      "type": "book",
+      "author": "Varun Gupta",
+      "language": "English",
+      "genre": "Activity & Learning",
+      "description": "Early numbers, shapes, patterns and playful maths activities.",
+      "label": "SR KIDS · VS-004",
+      "detailUrl": "/books/sr-kids-maths-adventure.html",
+      "availability": "planned",
+      "views": {
+        "books": 70,
+        "kids": 20
+      }
     }
   ]
 }
