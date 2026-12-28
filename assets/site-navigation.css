@@ -2,3 +2,6 @@
 .book-cover[src$="/maths-cover.webp"]{width:min(100%,178px);height:auto;aspect-ratio:2/3;object-fit:cover;object-position:right}
 
 .vs-skip-link{position:fixed;top:8px;left:8px;transform:translateY(-150%);z-index:1000;padding:12px 16px;background:#e9be69;color:#10131d;font-weight:800;border-radius:7px;text-decoration:none}.vs-skip-link:focus{transform:translateY(0)}main[tabindex='-1']:focus{outline:none}main [id],main[id]{scroll-margin-top:84px}@media(max-width:1100px){main [id],main[id]{scroll-margin-top:76px}.vs-site-inner{min-width:0}.vs-sitebar .vs-site-nav a{overflow-wrap:anywhere}.vs-sitebar .vs-menu-toggle{min-height:44px}}
+
+/* Establish the collapsed mobile menu before the first render; no-JS keeps all links available. */
+@media(max-width:1100px){html.vs-js .vs-sitebar .vs-menu-toggle{display:block}html.vs-js .vs-sitebar .vs-site-nav:not(.vs-open){display:none}}
