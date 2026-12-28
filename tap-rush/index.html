@@ -115,7 +115,7 @@ body:has(.srPremiumHome):not(:has(.worldMap,.game,.result,.srStoreOverlay,.srPau
 /* Artwork already includes its own golden frame; avoid double borders. */
 .srCollageTrial a.hasArtwork{border:0!important;box-shadow:none!important;border-radius:0!important;background-color:transparent!important}
 .srCollageTrial .srCollageBottom.hasArtwork{background-size:100% 100%!important}
-</style><style>body:has(.srPremiumHome) .srCollageTrial .srCollageTop,body:has(.srPremiumHome) .srCollageTrial .srCollageBottom{background-size:100% 100%!important;background-repeat:no-repeat!important;background-position:center!important}</style><style id="sr-web-banner-fix-463">body:has(.srPremiumHome) .srCollageTrial a.hasArtwork{background-size:contain!important;background-repeat:no-repeat!important;background-position:center!important}</style></head>
+</style><style>body:has(.srPremiumHome) .srCollageTrial .srCollageTop,body:has(.srPremiumHome) .srCollageTrial .srCollageBottom{background-size:100% 100%!important;background-repeat:no-repeat!important;background-position:center!important}</style><style id="sr-web-banner-fix-463">body:has(.srPremiumHome) .srCollageTrial a.hasArtwork{background-size:contain!important;background-repeat:no-repeat!important;background-position:center!important}</style><link rel="canonical" href="https://veenastudios.in/tap-rush/"></head>
 <body><div id="root"></div><style id="sr-premium-home">
 .hub:has(.premiumHome){background:#061526!important}
 .hub:has(.premiumHome) .language,.hub:has(.premiumHome) .coinBox,.hub:has(.premiumHome) .gear,.hub:has(.premiumHome) .collectionNote{opacity:0!important;pointer-events:none!important}
@@ -325,7 +325,7 @@ const root=document.getElementById('root')||document.body;
 const COLLAGE_DEBUG=location.search.includes('collageDebug=1');
 // Deliberately no install-referral coins: native share is not proof of installation.
 const layer=document.createElement('div');layer.className='srCollageTrial';
-layer.innerHTML='<a class="srCollageTop" href="https://veenastudios.in/" target="_blank" rel="noopener noreferrer" aria-label="Explore SR Gamers"><strong>♛ VEENA STUDIOS</strong><b>🎮 SR GAMERS</b><small class="srCollageCTA">EXPLORE OUR GAMES ❯</small></a><a class="srCollageBottom" href="https://veenastudios.in/" target="_blank" rel="noopener noreferrer" aria-label="Explore SR Kids"><strong>📚 SR KIDS 🚀</strong><small>LEARNING · ACTIVITIES · STORIES</small><b class="srCollageCTA">EXPLORE NOW ❯</b></a>';
+layer.innerHTML='<a class="srCollageTop" href="https://veenastudios.in/games.html" target="_blank" rel="noopener noreferrer" aria-label="Explore SR Gamers"><strong>♛ VEENA STUDIOS</strong><b>🎮 SR GAMERS</b><small class="srCollageCTA">EXPLORE OUR GAMES ❯</small></a><a class="srCollageBottom" href="https://veenastudios.in/sr-kids.html" target="_blank" rel="noopener noreferrer" aria-label="Explore SR Kids"><strong>📚 SR KIDS 🚀</strong><small>LEARNING · ACTIVITIES · STORIES</small><b class="srCollageCTA">EXPLORE NOW ❯</b></a>';
 document.body.appendChild(layer);
 const shareButton=document.createElement('button');
 shareButton.className='srCollageShare';shareButton.type='button';shareButton.textContent='↗ SHARE GAME';shareButton.setAttribute('title','Share Tap Rush link');
