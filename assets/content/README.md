@@ -11,3 +11,6 @@ Edit `assets/content/catalog.json` once for each book, novel, short story or com
 - Books, Stories, eBooks and Comics have separate presentation layouts and one data source; the original reading pages and files remain in place.
 
 GitHub Pages is static: updating this JSON and uploading assets then publishing the repository is the editor workflow. There is no public authenticated upload/admin dashboard. Current static HTML snapshots are retained for script-disabled visitors and temporary request failure; regenerate those snapshots when doing a full SEO/static export. Normal browsers fetch the current central JSON on each page load. Never publish a private draft or replace an unrelated PDF.
+
+### Individual sharing
+Each record must use a dedicated HTML page for `detailUrl` with its own canonical URL and Open Graph title, description and full cover URL; never use the raw PDF as `detailUrl`. Keep the PDF as `readUrl` and `downloadUrl`. Shelf Share buttons are generated automatically from the catalogue detailUrl. The shared share.js supports native sharing, clipboard copy and manual copy. Add the shared stylesheet/script and a title Share link to each new detail page, and update the sitemap. Static shelf fallbacks should be kept in sync.
