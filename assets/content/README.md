@@ -14,3 +14,5 @@ GitHub Pages is static: updating this JSON and uploading assets then publishing 
 
 ### Individual sharing
 Each record must use a dedicated HTML page for `detailUrl` with its own canonical URL and Open Graph title, description and full cover URL; never use the raw PDF as `detailUrl`. Keep the PDF as `readUrl` and `downloadUrl`. Shelf Share buttons are generated automatically from the catalogue detailUrl. The shared share.js supports native sharing, clipboard copy and manual copy. Add the shared stylesheet/script and a title Share link to each new detail page, and update the sitemap. Static shelf fallbacks should be kept in sync.
+
+For social previews, create a separate compressed JPEG in `/assets/share/` (ideally under 200 KB, full cover preserved) and use it in `og:image`, `og:image:type`, `og:image:width`, `og:image:height`, and `twitter:image`. Existing cover assets for website display remain unchanged.
