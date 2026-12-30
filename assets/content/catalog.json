@@ -242,7 +242,9 @@
       "description": "Relationships, emotions and the questions we often leave unspoken.",
       "label": "VEENA PUBLISHING",
       "detailUrl": "/books/love.html",
-      "availability": "planned",
+      "readUrl": "/assets/books/love/chapters/LOVE_Hindi_Chapter_01_Part_01.pdf",
+      "downloadUrl": "/assets/books/love/chapters/LOVE_Hindi_Chapter_01_Part_01.pdf",
+      "availability": "preview",
       "views": {
         "books": 50,
         "ebooks": 70
